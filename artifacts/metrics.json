@@ -1,0 +1,84 @@
+{
+  "dataset_rows": 200,
+  "features": [
+    "Age",
+    "Annual Income (k$)",
+    "Spending Score (1-100)"
+  ],
+  "selected_k": 6,
+  "elbow_inertia": {
+    "2": 389.3861889564371,
+    "3": 295.2122461555488,
+    "4": 205.22514747675922,
+    "5": 168.24758017556837,
+    "6": 133.86833362685582,
+    "7": 117.01155455889811,
+    "8": 103.82857758796288,
+    "9": 92.3494576711305,
+    "10": 81.98705228228928
+  },
+  "silhouette_by_k": {
+    "2": 0.33547192894004574,
+    "3": 0.357793388710272,
+    "4": 0.4039582785148566,
+    "5": 0.41664341513732767,
+    "6": 0.4274281499158017,
+    "7": 0.417231894954916,
+    "8": 0.4086811760366162,
+    "9": 0.4200735068174298,
+    "10": 0.39728404472961004
+  },
+  "model_comparison": {
+    "kmeans_silhouette": 0.4274281499158017,
+    "agglomerative_silhouette": 0.4201169558789579
+  },
+  "pca_explained_variance_ratio": [
+    0.4426616720824504,
+    0.33308378461522414
+  ],
+  "segments": {
+    "0": {
+      "name": "mature, higher income, lower spending",
+      "count": 33,
+      "mean_age": 41.93939393939394,
+      "mean_income_kusd": 88.93939393939394,
+      "mean_spending_score": 16.96969696969697
+    },
+    "1": {
+      "name": "mature, lower income, lower spending",
+      "count": 45,
+      "mean_age": 56.333333333333336,
+      "mean_income_kusd": 54.266666666666666,
+      "mean_spending_score": 49.06666666666667
+    },
+    "2": {
+      "name": "younger, lower income, higher spending",
+      "count": 24,
+      "mean_age": 25.25,
+      "mean_income_kusd": 25.833333333333332,
+      "mean_spending_score": 76.91666666666667
+    },
+    "3": {
+      "name": "younger, higher income, higher spending",
+      "count": 39,
+      "mean_age": 32.69230769230769,
+      "mean_income_kusd": 86.53846153846153,
+      "mean_spending_score": 82.12820512820512
+    },
+    "4": {
+      "name": "younger, lower income, lower spending",
+      "count": 38,
+      "mean_age": 26.68421052631579,
+      "mean_income_kusd": 57.578947368421055,
+      "mean_spending_score": 47.78947368421053
+    },
+    "5": {
+      "name": "mature, lower income, lower spending",
+      "count": 21,
+      "mean_age": 45.523809523809526,
+      "mean_income_kusd": 26.285714285714285,
+      "mean_spending_score": 19.38095238095238
+    }
+  },
+  "limitations": "Cluster labels describe sample averages; there is no ground truth or causal interpretation. Elbow chart should be examined before final k choice."
+}
