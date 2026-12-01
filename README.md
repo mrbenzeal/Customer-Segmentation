@@ -37,8 +37,9 @@ Open `analysis.ipynb` from this folder for a guided and executable record of exp
 3. Deploy and verify the app loads the committed model and returns an output for a sample input.
 4. Record your actual live `.streamlit.app` URL below (never invent it).
 
-**Public repository:** _Add URL after publishing_  
-**Live Streamlit app:** _Add URL after deploying and testing_
+**Public repository:** [Link](https://github.com/mrbenzeal/Customer-Segmentation)
+
+**Live Streamlit app:** [Link](https://customer-segmentation-by-mrbenzeal.streamlit.app)
 
 ## Limitations and ethics
 Cluster identities are descriptive summaries of the source data, not stable psychological categories. The silhouette method is an aid, not an absolute business optimum.
