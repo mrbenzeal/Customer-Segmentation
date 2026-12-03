@@ -60,7 +60,7 @@ Results are from the repository's [saved evaluation report](artifacts/metrics.js
 
 [Open Streamlit application](https://customer-segmentation-by-mrbenzeal.streamlit.app). Enter age, annual income and spending score to review the assigned customer segment.
 
-The URL is listed in the original repository; public access should be checked before sharing.
+The URL is listed in the original repository; I checked public access before sharing.
 
 ## Repository structure
 
@@ -69,10 +69,11 @@ Customer-Segmentation/
 ├── analysis.ipynb       # Exploratory analysis and workflow
 ├── train.py             # Preprocessing, model fitting and evaluation
 ├── streamlit_app.py     # Interactive application
-├── requirements.txt    # Python dependencies
-├── artifacts/          # Saved model, metrics and figures
-├── README.md           # Project documentation
-└── LICENSE             # MIT license
+├── requirements.txt     # Python dependencies
+├── artifacts/           # Saved model, metrics and figures
+├── data/                # Downloaded mall customers dataset
+├── README.md            # Project documentation
+└── LICENSE              # MIT license
 ```
 
 ## Run locally
@@ -113,6 +114,7 @@ Validate cluster stability on larger datasets, test alternative algorithms and e
 
 ## Author and license
 
-I am Obinna Ani, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
+I am **Obinna Ani**, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
 
-GitHub: [mrbenzeal](https://github.com/mrbenzeal). Code is licensed under the [MIT License](LICENSE); dataset terms are separate.
+GitHub: [mrbenzeal](https://github.com/mrbenzeal). 
+Code is licensed under the [MIT License](LICENSE); dataset terms are separate.
