@@ -27,7 +27,8 @@ Uniform marketing strategies can overlook meaningful differences in shopping beh
 
 - Source: [Mall Customers](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python)
 - Records used: 200
-- Inputs and target: Age, annual income in thousands of dollars and spending score (1–100). No labeled target.
+- Inputs: Age, annual income in thousands of dollars and spending score (1–100).
+- Target: No labelled target.
 
 ## Technology stack
 
