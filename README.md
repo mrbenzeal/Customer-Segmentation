@@ -113,6 +113,14 @@ Small sample, no ground-truth labels and subjective cluster descriptions limit g
 
 Validate cluster stability on larger datasets, test alternative algorithms and evaluate business outcomes before targeting customers.
 
+###  :movie_camera: Video Demo
+- After a brief introduction, let's dive a little deeper into the project.
+- Here is the walkthrough of the Mall Customer Segmentation project.
+
+<html><body><div><video src="https://github.com/mrbenzeal/Customer-Segmentation/blob/main/Customer%20Segmentation%20Demonstration%20Video/Customer%20Segmentation%20Demonstration%20Video.mp4"  autoplay loop controls width="500"></video></div></body></html>
+
+<p align="center">Video Demonstration</p>
+
 ## Author and license
 
 I am **Obinna Ani**, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
