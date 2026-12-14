@@ -113,7 +113,7 @@ Small sample, no ground-truth labels and subjective cluster descriptions limit g
 
 Validate cluster stability on larger datasets, test alternative algorithms and evaluate business outcomes before targeting customers.
 
-###  :movie_camera: Video Demo
+##  :movie_camera: Video Demo
 - After a brief introduction, let's dive a little deeper into the project.
 - Here is the walkthrough of the Mall Customer Segmentation project.
 
