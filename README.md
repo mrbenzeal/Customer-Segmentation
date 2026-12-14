@@ -117,7 +117,7 @@ Validate cluster stability on larger datasets, test alternative algorithms and e
 - After a brief introduction, let's dive a little deeper into the project.
 - Here is the walkthrough of the Mall Customer Segmentation project.
 
-<html><body><div><video src="https://github.com/mrbenzeal/Customer-Segmentation/blob/main/Customer%20Segmentation%20Demonstration%20Video/Customer%20Segmentation%20Demonstration%20Video.mp4"  autoplay loop controls width="500"></video></div></body></html>
+https://github.com/user-attachments/assets/1ab70228-583f-4891-b782-fefd44c98e2c
 
 <p align="center">Video Demonstration</p>
 
